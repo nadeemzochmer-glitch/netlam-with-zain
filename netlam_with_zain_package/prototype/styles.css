@@ -1,8 +1,0 @@
-﻿:root{--primary:#0D3F2A;--gold:#D4A857;--accent:#1C4E80;--bg:#FFFFFF;--text:#0A0A0A}
-body{font-family:Inter, Roboto, sans-serif;background:var(--bg);color:var(--text);margin:0}
-.splash{display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;background:linear-gradient(135deg,var(--primary),var(--accent));color:white}
-.logo-ring{width:120px;height:120px;border-radius:60px;border:6px solid rgba(212,168,87,0.9);display:flex;align-items:center;justify-content:center;font-size:48px}
-.cta{background:var(--gold);border:none;padding:12px 24px;border-radius:10px;cursor:pointer}
-.hidden{display:none}
-.card{background:white;border-radius:12px;padding:16px;margin:8px;box-shadow:0 4px 12px rgba(0,0,0,0.08)}
-.gold{background:var(--gold);border:none;padding:8px 16px;border-radius:8px;cursor:pointer;color:#08120E}
